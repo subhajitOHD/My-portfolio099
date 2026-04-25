@@ -1,0 +1,24 @@
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.temp-header {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.temp-header h1 {
+  animation: fadeIn 1s ease;
+}
+
+.temp-header p {
+  color: var(--color-text-muted);
+  margin-top: 1rem;
+  animation: fadeIn 1.2s ease;
+}
